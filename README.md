@@ -9,10 +9,10 @@
 I build AI systems that work on real, messy data: handwriting recognition for a low-resource language,<br>
 document Q&A with retrieval-augmented generation, and the SQL and web code that turns models into usable tools.
 
-[![Website](https://img.shields.io/badge/jcbnesh.com-161826?style=for-the-badge&logo=googlechrome&logoColor=9184D9)](https://jcbnesh.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161826?style=for-the-badge&logo=linkedin&logoColor=9184D9)](https://www.linkedin.com/in/jcbnesh/)
-[![Email](https://img.shields.io/badge/Email-161826?style=for-the-badge&logo=gmail&logoColor=9184D9)](mailto:yagub.ismailli@gmail.com)
-[![Blog](https://img.shields.io/badge/Blog-161826?style=for-the-badge&logo=rss&logoColor=9184D9)](https://jcbnesh.com/blog)
+[![Website](./assets/badges/jcbneshcom-161826.svg)](https://jcbnesh.com)
+[![LinkedIn](./assets/badges/linkedin-161826.svg)](https://www.linkedin.com/in/jcbnesh/)
+[![Email](./assets/badges/email-161826.svg)](mailto:yagub.ismailli@gmail.com)
+[![Blog](./assets/badges/blog-161826.svg)](https://jcbnesh.com/blog)
 
 📍 Würzburg, Germany &nbsp;·&nbsp; 💼 Open to **working student (Werkstudent)** roles in AI, data and software — remote or in Würzburg
 
@@ -44,29 +44,29 @@ document Q&A with retrieval-augmented generation, and the SQL and web code that 
 ## 🛠️ Tech stack
 
 **AI / Machine learning**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Python](./assets/badges/python-3776ab.svg)
+![PyTorch](./assets/badges/pytorch-ee4c2c.svg)
+![Hugging Face](./assets/badges/huggingface-ffd21e.svg)
+![TensorFlow](./assets/badges/tensorflow-ff6f00.svg)
+![scikit-learn](./assets/badges/scikit--learn-f7931e.svg)
+![Pandas](./assets/badges/pandas-150458.svg)
+![NumPy](./assets/badges/numpy-013243.svg)
 
 **Data / SQL**<br>
-![Oracle](https://img.shields.io/badge/Oracle%20SQL%20%26%20PL%2FSQL-F80000?style=flat-square&logo=oracle&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Oracle](./assets/badges/oraclesqlplsql-f80000.svg)
+![PostgreSQL](./assets/badges/postgresql-4169e1.svg)
+![MySQL](./assets/badges/mysql-4479a1.svg)
+![Power BI](./assets/badges/powerbi-f2c811.svg)
 
 **Web / Tools**<br>
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![TypeScript](./assets/badges/typescript-3178c6.svg)
+![JavaScript](./assets/badges/javascript-f7df1e.svg)
+![Next.js](./assets/badges/nextjs-000000.svg)
+![React](./assets/badges/react-20232a.svg)
+![Node.js](./assets/badges/nodejs-339933.svg)
+![Tailwind CSS](./assets/badges/tailwindcss-06b6d4.svg)
+![Git](./assets/badges/git-f05032.svg)
+![Linux](./assets/badges/linux-fcc624.svg)
 
 ---
 
@@ -92,9 +92,9 @@ document Q&A with retrieval-augmented generation, and the SQL and web code that 
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-JCBNesh-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/JCBNesh/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-jcbnesh-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/jcbnesh)
-[![eolymp](https://img.shields.io/badge/eolymp-JcbNesh-2E7D32?style=for-the-badge)](https://eolymp.com/users/JcbNesh)
+[![LeetCode](./assets/badges/leetcode-jcbnesh-ffa116.svg)](https://leetcode.com/u/JCBNesh/)
+[![Codeforces](./assets/badges/codeforces-jcbnesh-1f8acb.svg)](https://codeforces.com/profile/jcbnesh)
+[![eolymp](./assets/badges/eolymp-jcbnesh-2e7d32.svg)](https://eolymp.com/users/JcbNesh)
 
 <a href="https://leetcode.com/u/JCBNesh/"><img src="https://leetcard.jacoblin.cool/JCBNesh?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats" /></a>
 
