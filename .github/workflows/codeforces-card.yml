@@ -1,0 +1,32 @@
+# Redraws the Codeforces card in README.md (assets/stats/codeforces.svg).
+# Runs once a day, when its script changes, and on demand from the Actions tab.
+name: Codeforces card
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/codeforces-card.mjs
+      - .github/workflows/codeforces-card.yml
+  schedule:
+    - cron: "47 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/codeforces-card.mjs
+      - name: Commit the card if it changed
+        run: |
+          git add assets/stats/codeforces.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Codeforces card"
+          git pull --rebase
+          git push

@@ -96,7 +96,8 @@ document Q&A with retrieval-augmented generation, and the SQL and web code that 
 [![Codeforces](./assets/badges/codeforces-jcbnesh-1f8acb.svg)](https://codeforces.com/profile/jcbnesh)
 [![eolymp](./assets/badges/eolymp-jcbnesh-2e7d32.svg)](https://eolymp.com/users/JcbNesh)
 
-<a href="https://leetcode.com/u/JCBNesh/"><img src="https://leetcard.jacoblin.cool/JCBNesh?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats" /></a>
+<a href="https://leetcode.com/u/JCBNesh/"><img width="49%" src="https://leetcard.jacoblin.cool/JCBNesh?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats" /></a>
+<a href="https://codeforces.com/profile/jcbnesh"><img width="49%" src="./assets/stats/codeforces.svg" alt="Codeforces stats" /></a>
 
 </div>
 
